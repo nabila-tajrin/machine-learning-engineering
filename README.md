@@ -15,6 +15,7 @@ This repository showcases practical ML Engineering skills — from data preproce
 | [`02-decision-trees-ensemble`](02-decision-trees-ensemble/) | **Experiment 02** — decision trees & ensembles (Iris) |
 | [`03-titanic-naive-bayes`](03-titanic-naive-bayes/) | **Experiment 03** — Titanic survival with GaussianNB |
 | [`07-svm-handwritten-digits`](07-svm-handwritten-digits/) | **Experiment 07** — SVM handwritten digit recognition |
+| [`lca-01-handwritten-vs-printed-svm`](lca-01-handwritten-vs-printed-svm/) | **LCA 01** — handwritten vs printed text (HOG + SVM) |
 
 ```bash
 # Experiment 01
@@ -29,6 +30,9 @@ cd ../03-titanic-naive-bayes && pip install -r requirements.txt && python naive_
 
 # Experiment 07
 cd ../07-svm-handwritten-digits && pip install -r requirements.txt && python svm_digits.py
+
+# LCA 01
+cd ../lca-01-handwritten-vs-printed-svm && pip install -r requirements.txt && python classify_text_type_svm.py
 ```
 
 ## Other topics
@@ -40,7 +44,7 @@ cd ../07-svm-handwritten-digits && pip install -r requirements.txt && python svm
 
 ## Tech Stack
 - Python
-- Scikit-learn, NumPy, Pandas, Matplotlib, Seaborn
+- Scikit-learn, NumPy, Pandas, Matplotlib, Seaborn, scikit-image, OpenCV
 - MLflow, Docker, FastAPI (MLOps paths)
 
 ## Installation
