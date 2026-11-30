@@ -1,57 +1,46 @@
 # Machine Learning Engineering
 
-> End-to-end Machine Learning projects focusing on production-ready practices, MLOps, and scalable systems.
-
 **Author:** [Nabila Tajrin](https://github.com/nabilatajrin)
 
-## Overview
-This repository showcases practical ML Engineering skills — from data preprocessing to model deployment, monitoring, and scaling.
+## Folder prefixes
 
-## Experiments & labs
+| Prefix | Meaning |
+|--------|--------|
+| `lab_` | Lab experiments (runnable Python) |
+| `lca_` | LCA / assignment projects |
+| `course_` | Course tracks (exercises / notes) — *pending rename of older folders* |
+
+See [NAMING.md](NAMING.md).
+
+## Labs
 
 | Folder | Description |
 |--------|-------------|
-| [`01-linear-regression`](01-linear-regression/) | **Experiment 01** — manual + sklearn linear regression |
-| [`02-decision-trees-ensemble`](02-decision-trees-ensemble/) | **Experiment 02** — decision trees & ensembles (Iris) |
-| [`03-titanic-naive-bayes`](03-titanic-naive-bayes/) | **Experiment 03** — Titanic survival with GaussianNB |
-| [`07-svm-handwritten-digits`](07-svm-handwritten-digits/) | **Experiment 07** — SVM handwritten digit recognition |
-| [`lca-01-handwritten-vs-printed-svm`](lca-01-handwritten-vs-printed-svm/) | **LCA 01** — handwritten vs printed text (HOG + SVM) |
+| [`lab_01-linear-regression`](lab_01-linear-regression/) | Linear regression (manual + sklearn) |
+| [`lab_02-decision-trees-ensemble`](lab_02-decision-trees-ensemble/) | Decision trees & ensembles (Iris) |
+| [`lab_03-titanic-naive-bayes`](lab_03-titanic-naive-bayes/) | Titanic + GaussianNB |
+| [`lab_04-svm-handwritten-digits`](lab_04-svm-handwritten-digits/) | SVM digits |
+| [`lca_01-handwritten-vs-printed-svm`](lca_01-handwritten-vs-printed-svm/) | HOG + SVM text type |
 
 ```bash
-# Experiment 01
-cd 01-linear-regression && pip install -r requirements.txt && python linear_regression.py
-
-# Experiment 02
-cd ../02-decision-trees-ensemble && pip install -r requirements.txt
-python 01_decision_tree_iris.py && python 02_ensemble_methods_iris.py
-
-# Experiment 03
-cd ../03-titanic-naive-bayes && pip install -r requirements.txt && python naive_bayes_titanic.py
-
-# Experiment 07
-cd ../07-svm-handwritten-digits && pip install -r requirements.txt && python svm_digits.py
-
-# LCA 01
-cd ../lca-01-handwritten-vs-printed-svm && pip install -r requirements.txt && python classify_text_type_svm.py
+cd lab_01-linear-regression && pip install -r requirements.txt && python linear_regression.py
+cd ../lab_04-svm-handwritten-digits && pip install -r requirements.txt && python svm_digits.py
+cd ../lca_01-handwritten-vs-printed-svm && pip install -r requirements.txt && python classify_text_type_svm.py
 ```
 
-## Other topics
-- Feature engineering and data pipelines
-- Supervised learning with scikit-learn
-- Exploratory data analysis
-- MLOps fundamentals
-- End-to-end projects
+Legacy unprefixed lab folders (`01-…`, `07-…`) may still exist temporarily; prefer the `lab_` / `lca_` paths.
 
-## Tech Stack
-- Python
-- Scikit-learn, NumPy, Pandas, Matplotlib, Seaborn, scikit-image, OpenCV
-- MLflow, Docker, FastAPI (MLOps paths)
+## Course material (legacy names)
 
-## Installation
-```bash
-git clone https://github.com/nabilatajrin/machine-learning-engineering.git
-cd machine-learning-engineering
-```
+- `supervised-learning-with-scikit-learn`
+- `Data Preprocessing for Machine Learning`
+- `Exploratory Data Analysis in Python`
+- `MLOps Fundamentals`
+- `Understanding Data Engineering`
+- `Understanding Machine Learning`
+- `end-to-end-machine-learning`
+
+These will use the `course_` prefix when renamed.
 
 ## License
 MIT © Nabila Tajrin
